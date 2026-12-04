@@ -1,0 +1,15 @@
+# Simple model name list
+# Each model should have its data in models/<model_name>/
+# Input files: in.dat, sin.dat, tmate.dat, sina.dat.t
+# Output: output/<model_name>/
+model_1
+model_2
+model_3
+model_4
+model_5
+model_6
+model_7
+model_8
+model_9
+model_10
+model_11

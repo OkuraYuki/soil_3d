@@ -1,0 +1,5 @@
+case,verified_files,nodes,tetrahedra,verified_steps,tx_minus_nodes,tx_plus_nodes
+d20_w12_dt1_t16_none,7,382536,2199120,16,63,63
+d20_w12_dt1_t16_conductive,7,382536,2199120,16,63,63
+d20_w12_dt0.5_t16_none,7,382536,2199120,32,63,63
+d20_w12_dt0.5_t16_conductive,7,382536,2199120,32,63,63

@@ -1,0 +1,10 @@
+case,exit_code,report_written,snapshot_written,no_pulse,first_monitor_V
+baseline,0,True,True,True,0.3333333
+missing_material,-11,False,False,False,
+invalid_material_id,0,True,True,True,0.3333333
+missing_time,0,True,True,True,0.3333333
+malformed_pulse,0,True,True,True,0.3333333
+unmapped_pulse,0,True,True,True,0.3333333
+blocked_report,0,False,True,False,
+blocked_snapshot,0,True,False,True,0.3333333
+duplicate_dirichlet,0,True,True,True,0.3333333
